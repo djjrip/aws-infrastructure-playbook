@@ -1,6 +1,6 @@
 # AWS Infrastructure Playbook
 
-Production AWS patterns from building [GG Loop](https://ggloop.io) - a proof-of-effort gaming rewards platform. Not tutorials. Real infrastructure in production.
+Production AWS patterns from building [GG Loop](https://djjrip.github.io/) - a proof-of-effort gaming rewards platform. Not tutorials. Real infrastructure in production.
 
 ## Stack
 
@@ -36,8 +36,15 @@ Lambda    -> RDS (scheduled jobs)
 - `patterns/ses-email.md` - Domain verification, DKIM, sandbox exit
 - `patterns/bedrock.md` - Claude integration, prompt caching, cost control
 
+## Want this production stack implemented or audited?
+
+Need least-privilege IAM, private VPC networking, App Runner/CI deployment guardrails, or payment reliability checks built or reviewed?
+
+- **Payment & Ops Reliability:** [djjrip.github.io/payment-ops.html](https://djjrip.github.io/payment-ops.html)
+- **Book Implementation or Audit:** [djjrip.github.io/hire-now.html](https://djjrip.github.io/hire-now.html)
+
 ## About
 
-Built by [Jayson Quindao](https://github.com/djjrip), Founder & Full-Stack Engineer at [GG Loop LLC](https://ggloop.io).
+Built by [Jayson Quindao](https://github.com/djjrip), Founder & Full-Stack Engineer at [GG Loop LLC](https://djjrip.github.io/).
 
 Stack: TypeScript, Node.js, React, PostgreSQL, Drizzle ORM, AWS, Tauri/Rust, Electron
